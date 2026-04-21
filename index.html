@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container" id="container">
+      <header>
+        <div class="calendar">
+          <p id="day">Sun</p>
+          <h1 id="date">19</h1>
+          <p id="month">April</p>
+        </div>
+        <div class="quantity">
+          <h3>1 дело</h3>
+          <div class="completed">
+            <h4 id="progress">1/2</h4>
+            <div class="progressBar">
+              <span id="done"></span>
+              <span id="not-done"></span>
+            </div>
+          </div>
+        </div>
+        <button id="addBtn">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="50"
+            height="50"
+            viewBox="0 0 15 15"
+          >
+            <circle cx="7.5" cy="7.5" r="7.5" fill="#0abab5" />
+            <rect x="6.5" y="3" width="2" height="9" fill="#292929" />
+            <rect x="3" y="6.5" width="9" height="2" fill="#292929" />
+          </svg>
+        </button>
+      </header>
+      <main></main>
+    </div>
+    <div class="popup" id="popup">
+      <input type="text" placeholder="Введите текст" id="userTask" />
+      <button id="newTask">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="50"
+          height="50"
+          viewBox="0 0 120 120"
+        >
+          <polyline
+            points="25,60 50,85 95,35"
+            fill="none"
+            stroke="#0abab5"
+            stroke-width="12"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+    <script src="script.js"></script>
+  </body>
+</html>
